@@ -1,0 +1,25 @@
+student_id,name,department,gender,maths,science,english,attendance_pct,city
+101,Asha Rao,CSE,F,92.0,88.0,79.0,95.0,Pune
+102,Ravi Kumar,ECE,M,67.0,72.0,81.0,82.0,Delhi
+103,Meena Iyer,CSE,F,45.0,52.0,58.0,60.0,Chennai
+104,Sameer Khan,MECH,M,78.0,66.0,70.0,74.0,Delhi
+105,Neha Singh,CSE,F,85.0,91.0,88.0,98.0,Faridabad
+106,Arjun Das,ECE,M,56.0,63.0,69.0,77.0,Kolkata
+107,Priya Sharma,MECH,F,73.0,80.0,76.0,88.0,Jaipur
+108,Kabir Verma,CSE,M,34.0,48.0,42.0,68.0,Delhi
+109,Sara Ali,ECE,F,89.0,84.0,90.0,92.0,Faridabad
+110,Dev Patel,MECH,M,61.0,58.0,64.0,71.0,Ahmedabad
+111,Isha Gupta,CSE,F,96.0,94.0,93.0,99.0,Pune
+112,Manav Joshi,ECE,M,70.0,75.0,72.0,85.0,Jaipur
+113,Tanya Roy,MECH,F,82.0,79.0,86.0,91.0,Kolkata
+114,Omar Khan,CSE,M,49.0,55.0,51.0,65.0,Delhi
+115,Riya Nair,ECE,F,88.0,90.0,87.0,96.0,Chennai
+116,Karan Mehta,MECH,M,65.0,69.0,62.0,79.0,Ahmedabad
+117,Anaya Bose,CSE,F,77.0,83.0,80.0,89.0,Kolkata
+118,Vikram Rao,ECE,M,53.0,60.0,57.0,73.0,Pune
+119,Simran Kaur,MECH,F,91.0,87.0,89.0,97.0,Faridabad
+120,Rahul Jain,CSE,M,38.0,44.0,46.0,62.0,Jaipur
+101,Asha Rao,CSE,F,92.0,88.0,79.0,95.0,Pune
+121,Nitin Paul,ECE,M,,71.0,68.0,,Delhi
+122,Pooja Das,CSE,F,84.0,,90.0,93.0,Chennai
+123,Aman Gill,MECH,M,72.0,74.0,,81.0,Pune
